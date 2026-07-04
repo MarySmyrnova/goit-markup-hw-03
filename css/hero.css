@@ -1,11 +1,14 @@
 .hero {
     background-color: #2e2f42;
+    padding: 188px 0;
 }
 
 .hero-title {
     font-size: 56px;
     line-height: 1.07;
     letter-spacing: 0.02em;
+    max-width: 496px;
+    margin: 0 auto 48px;
     text-align: center;
     color: #ffffff;
 }
@@ -19,9 +22,12 @@
     line-height: 1.5;
     letter-spacing: 0.04em;
     cursor: pointer;
+    display: block;
+    margin: 0 auto;
 }
 
 .hero-button:hover,
 .hero-button:focus {
     background-color: #404bbf;
 }
+

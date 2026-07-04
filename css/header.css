@@ -6,6 +6,7 @@
     letter-spacing: 0.03em;
     text-transform: uppercase;
     color: #4d5ae5;
+    margin-right: 76px;
 }
 
 .logo-accent {
@@ -41,6 +42,7 @@
 
 .page-header {
     background-color: #ffffff;
+    border-bottom: 1px solid #e7e9fc;
 }
 
 .logo-accent {
@@ -52,6 +54,8 @@
     line-height: 1.5;
     letter-spacing: 0.02em;
     color: #2e2f42;
+    display: block;
+    padding: 24px 0;
 }
 
 .nav-link:hover,
@@ -67,9 +71,32 @@
     line-height: 1.5;
     letter-spacing: 0.02em;
     color: #434455;
+    display: block;
+    padding: 24px 0;
 }
 
 .address-link:hover,
 .address-link:focus {
     color: #404bbf;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.page-nav {
+    display: flex;
+    align-items: center;
+}
+
+.nav-list {
+    display: flex;
+    gap: 40px;
+}
+
+.address-list {
+    display: flex;
+    gap: 40px;
 }

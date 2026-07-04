@@ -21,48 +21,53 @@
     <!--header-->
 
     <header class="page-header" id="header">
-      <a class="logo" href="./index.html">
-        Web<span class="logo-accent">Studio</span>
-      </a>
+      <div class="container header-container">
+        <nav class="page-nav">
+          <a class="logo" href="./index.html">
+            Web<span class="logo-accent">Studio</span>
+          </a>
 
-      <nav class="page-nav">
-        <ul class="nav-list">
-          <li class="nav-item">
-            <a class="nav-link" href="#features">Features</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#team">Team</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#portfolio">Portfolio</a>
-          </li>
-        </ul>
-      </nav>
+          <ul class="nav-list">
+            <li class="nav-item">
+              <a class="nav-link" href="#features">Features</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#team">Team</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#portfolio">Portfolio</a>
+            </li>
+          </ul>
+        </nav>
 
-      <address class="address">
-        <ul class="address-list">
-          <li class="address-item">
-            <a class="address-link" href="mailto:info@devstudio.com">
-              info@devstudio.com
-            </a>
-          </li>
-          <li class="address-item">
-            <a class="address-link" href="tel:+110001111111">
-              +11 (000) 111-11-11
-            </a>
-          </li>
-        </ul>
-      </address>
+        <address class="address">
+          <ul class="address-list">
+            <li class="address-item">
+              <a class="address-link" href="mailto:info@devstudio.com">
+                info@devstudio.com
+              </a>
+            </li>
+            <li class="address-item">
+              <a class="address-link" href="tel:+110001111111">
+                +11 (000) 111-11-11
+              </a>
+            </li>
+          </ul>
+        </address>
+      </div>
     </header>
     <!--main-content-->
     <main>
       <section class="hero" id="hero">
-        <h1 class="hero-title">Effective Solutions for Your Business</h1>
-        <button class="hero-button" type="button">Order Service</button>
+        <div class="container">
+          <h1 class="hero-title">Effective Solutions for Your Business</h1>
+          <button class="hero-button" type="button">Order Service</button>
+        </div>
       </section>
 
-      <section class="features" id="features">
-        <h2 class="features-title">Our Features</h2>
+      <section class="features section" id="features"> 
+        <div class="container">
+        <h2 class="sr-only">Our Features</h2>
 
         <ul class="features-list">
           <li class="features-item">
@@ -94,43 +99,57 @@
             </p>
           </li>
         </ul>
+        <div>
       </section>
 
-      <section class="team" id="team">
+      <section class="team section" id="team">
+        <div class="container">
         <h2 class="team-title">Our Team</h2>
 
         <ul class="team-list">
           <li class="team-item">
             <img src="./images/team-1.jpg" alt="Mark Guerrero" width="264" />
+            <div class="team-card"> 
             <h3 class="team-subtitle">Mark Guerrero</h3>
             <p class="team-text">Product Designer</p>
+            </div>
           </li>
           <li class="team-item">
             <img src="./images/team-2.jpg" alt="Tom Ford" width="264" />
+            <div class="team-card">
             <h3 class="team-subtitle">Tom Ford</h3>
             <p class="team-text">Frontend Developer</p>
+            </div>
           </li>
           <li class="team-item">
             <img src="./images/team-3.jpg" alt="Camila Garcia" width="264" />
+            <div class="team-card">
             <h3 class="team-subtitle">Camila Garcia</h3>
             <p class="team-text">Marketing</p>
+            </div>
           </li>
           <li class="team-item">
             <img src="./images/team-4.jpg" alt="Daniel Wilson" width="264" />
+            <div class="team-card">
             <h3 class="team-subtitle">Daniel Wilson</h3>
             <p class="team-text">UI Designer</p>
+            </div>
           </li>
         </ul>
+        <div>
       </section>
 
-      <section class="portfolio" id="portfolio">
+      <section class="portfolio section" id="portfolio">
+        <div class="container">
         <h2 class="portfolio-title">Our Portfolio</h2>
 
         <ul class="portfolio-list">
           <li class="portfolio-item">
             <img src="./images/portfolio-1.jpg" alt="Banking App" width="360" />
+            <div class="portfolio-card">
             <h3 class="portfolio-subtitle">Banking App</h3>
             <p class="portfolio-text">App</p>
+            </div>
           </li>
 
           <li class="portfolio-item">
@@ -139,8 +158,10 @@
               alt="Cashless Payment"
               width="360"
             />
+            <div class="portfolio-card">
             <h3 class="portfolio-subtitle">Cashless Payment</h3>
             <p class="portfolio-text">Marketing</p>
+            </div>
           </li>
 
           <li class="portfolio-item">
@@ -149,8 +170,10 @@
               alt="Meditation App"
               width="360"
             />
+            <div class="portfolio-card">
             <h3 class="portfolio-subtitle">Meditation App</h3>
             <p class="portfolio-text">App</p>
+            </div>
           </li>
 
           <li class="portfolio-item">
@@ -159,18 +182,22 @@
               alt="Taxi Service"
               width="360"
             />
+            <div class="portfolio-card">
             <h3 class="portfolio-subtitle">Taxi Service</h3>
             <p class="portfolio-text">Marketing</p>
+            </div>
           </li>
 
           <li class="portfolio-item">
             <img
               src="./images/portfolio-5.jpg"
               alt="Screen Illustrations"
-              width="360"
-            />
-            <h3 class="portfolio-subtitle">Screen Illustrations</h3>
+              width="360"/>
+            
+              <div class="portfolio-card">
+              <h3 class="portfolio-subtitle">Screen Illustrations</h3>
             <p class="portfolio-text">Design</p>
+            </div>
           </li>
 
           <li class="portfolio-item">
@@ -179,15 +206,19 @@
               alt="Online Courses"
               width="360"
             />
+            <div class="portfolio-card">
             <h3 class="portfolio-subtitle">Online Courses</h3>
             <p class="portfolio-text">Marketing</p>
+            </div>
           </li>
         </ul>
+        <div>
       </section>
     </main>
     <!--Footer-->
 
-    <footer class="footer" id="footer">
+    <footer class="page-footer">
+      <div class="container">
       <a class="footer-logo" href="./index.html">
         Web<span class="footer-logo-accent">Studio</span>
       </a>
@@ -195,6 +226,7 @@
         Increase the flow of customers and sales for your business with digital
         marketing & growth solutions.
       </p>
+    </div>
     </footer>
   </body>
 </html>
